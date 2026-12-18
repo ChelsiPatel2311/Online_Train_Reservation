@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Railway</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box; /* Added for better box model handling */
+        }
+
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif; /* Added a default font */
+        }
+
+        .navbar {
+            position: fixed;
+            height: 80px;
+            width: 100%; /* Changed to 100% for full width */
+            background: gray;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 0px;
+            z-index: 1000;
+        }
+
+        .navbar h3 {
+            margin-right: auto;
+            color: white;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar ul li {
+            margin: 0 8px;
+        }
+
+        .navbar ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+            padding: 6px 13px;
+            transition: background 0.3s; /* Added transition for hover effect */
+        }
+
+        .navbar ul li a:hover {
+            background: red; /* Added hover effect */
+            border-radius: 2px;
+        }
+
+        .l1 {
+            border-radius: 50%;
+            height: 60px;
+            width: 80px;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: em;
+            text-align: center;
+            position: fixed;
+            top: 80px;
+            width: 100%;
+            z-index: 999;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 120px 20px; /* Adjusted padding for better spacing */
+        }
+
+        .content {
+            max-width: 800px; /* Set a reasonable max width */
+            width: 90%;
+            text-align: center;
+            color: black;
+            background-color: #f9f9f9; /* Light background for content */
+            padding: 20px; /* Added padding for content */
+            border-radius: 8px; /* Rounded corners */
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+        }
+
+        h1 {
+            margin-bottom: 0px; /* Space below the heading */
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #5cb85c;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px; /* Space above the button */
+        }
+
+        button:hover {
+            background-color: #4cae4c; /* Darker green on hover */
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="navbar">
+            <img class="l1" src="q.jpg" alt="Logo">
+            <h3>Indian Railway</h3>
+            <ul>
+                <li><a class="active" href="logout.php">LOGOUT</a></li>
+            </ul>
+        </nav>
+    </div>
+
+   
+</body>
+</html>

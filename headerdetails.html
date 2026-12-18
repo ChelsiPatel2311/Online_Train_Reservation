@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Options</title>
+    <style>
+        body {
+            background-color: white;
+            text-align: center;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+        p {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+        @media (min-width: 640px) {
+            .grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        @media (min-width: 1024px) {
+            .grid {
+                grid-template-columns: repeat(5, 1fr);
+            }
+        }
+        .service {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+        }
+        .circle {
+            width: 80px; /* Adjust size as needed */
+            height: 80px; /* Adjust size as needed */
+            border: 2px solid #ccc;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 8px;
+        }
+        .service-title {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Have you not found the right one?</h1>
+        <p>Find a service suitable for you here.</p>
+        <div class="grid">
+            <div class="service" onclick="location.href='flights.html'">
+                <div class="circle">
+                    <span>✈️</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">FLIGHTS</p>
+            </div>
+            <div class="service" onclick="location.href='hotels.html'">
+                <div class="circle">
+                    <span>🏨</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">HOTELS</p>
+            </div>
+            <div class="service" onclick="location.href='rail-drishni.html'">
+                <div class="circle">
+                    <span>📈</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">RAIL DRISHTI</p>
+            </div>
+            <div class="service" onclick="location.href='e-catering.html'">
+                <div class="circle">
+                    <span>🍽️</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">E-CATERING</p>
+            </div>
+            <div class="service" onclick="location.href='bus.html'">
+                <div class="circle">
+                    <span>🚌</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">BUS</p>
+            </div>
+            <div class="service" onclick="location.href='holiday.php'">
+                <div class="circle">
+                    <span>🏖️</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">HOLIDAY PACKAGES</p>
+            </div>
+            <div class="service" onclick="location.href='holiday.php'">
+                <div class="circle">
+                    <span>🚂</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">TOURIST TRAIN</p>
+            </div>
+            <div class="service" onclick="location.href='place1.php'">
+                <div class="circle">
+                    <span>🏔️</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">HISTORICAL PLACE</p>
+            </div>
+            <div class="service" onclick="location.href='charter-train.html'">
+                <div class="circle">
+                    <span>🚇</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">CHARTER TRAIN</p>
+            </div>
+            <div class="service" onclick="location.href='gallery.html'">
+                <div class="circle">
+                    <span>🖼️</span> <!-- Using emoji for icon -->
+                </div>
+                <p class="service-title">GALLERY</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,2 @@
+ <?php include("header1.html");
+    include("header2.html"); ?>
